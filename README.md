@@ -13,7 +13,7 @@ own purposes.
 `tactful` can be installed using cargo.
 
 ```sh
-cargo install --git https://github.com/darkfirezz/tactful
+cargo install --git https://codeberg.org/darkfire/tactful
 ```
 
 ## Documentation

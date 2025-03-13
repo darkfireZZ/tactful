@@ -280,10 +280,10 @@ dependencies = [
 
 [[package]]
 name = "ical"
-version = "0.1.0"
-source = "git+https://github.com/darkfirezz/ical#9781730ce1f4553f76162edff43ce9f099c55f77"
+version = "0.1.1"
+source = "git+https://codeberg.org/darkfire/ical?rev=v0.1.1#608ae427d2dbf53a74b12ebecd453cdcab599cdd"
 dependencies = [
- "ical_vcard 0.4.0",
+ "ical_vcard 0.4.1",
  "uuid",
 ]
 
@@ -298,9 +298,9 @@ dependencies = [
 
 [[package]]
 name = "ical_vcard"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ebb65a055005c11e144594ad5e03426ce26bcadf99ae6927f9dc02a6c083010b"
+checksum = "7a7126db14d2b69f768daae07f898d86bede8fddc4bb9344f68ade52599d0f99"
 
 [[package]]
 name = "is-terminal"
@@ -571,7 +571,7 @@ dependencies = [
 
 [[package]]
 name = "tactful"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "anyhow",
  "chrono",
