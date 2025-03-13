@@ -13,6 +13,6 @@ clap = { version = "4.5.16", features = ["derive"] }
 # indicates that "CH" is a country code.
 country_codes = { version = "0.1.13", package = "rust_iso3166" }
 ical = { git = "https://codeberg.org/darkfire/ical", rev = "v0.1.1" }
-ical_vcard = "0.2.0"
+ical_vcard = "0.4.1"
 serde = { version = "1.0.209", features = ["derive"] }
 serde_json = "1.0.127"

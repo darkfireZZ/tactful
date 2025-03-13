@@ -283,17 +283,8 @@ name = "ical"
 version = "0.1.1"
 source = "git+https://codeberg.org/darkfire/ical?rev=v0.1.1#608ae427d2dbf53a74b12ebecd453cdcab599cdd"
 dependencies = [
- "ical_vcard 0.4.1",
+ "ical_vcard",
  "uuid",
-]
-
-[[package]]
-name = "ical_vcard"
-version = "0.2.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9e26daff2ede6762acf3194cc8917f170152b3b7f127dd168fbab2d4cdb31f61"
-dependencies = [
- "thiserror",
 ]
 
 [[package]]
@@ -577,7 +568,7 @@ dependencies = [
  "chrono",
  "clap",
  "ical",
- "ical_vcard 0.2.0",
+ "ical_vcard",
  "rust_iso3166",
  "serde",
  "serde_json",
